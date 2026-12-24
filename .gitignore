@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+.streamlit/secrets.toml
+models/*.joblib
+models/*.pkl
+models/metadata.json
+.ipynb_checkpoints/
