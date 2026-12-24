@@ -1,10 +1,2 @@
-__pycache__/
-.pytest_cache/
-.venv/
-venv/
-*.py[cod]
-.streamlit/secrets.toml
-models/*.joblib
-models/*.pkl
-models/metadata.json
-.ipynb_checkpoints/
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
